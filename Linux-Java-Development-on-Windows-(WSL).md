@@ -5,3 +5,5 @@
 **windows 10, intellij idea ultimate and wsl**: https://github.com/netdisco/netdisco/wiki/windows-10,-intellij-idea-ultimate-and-wsl
 
 **How to make Intellij Idea Windows font to look like Mac OS X**: https://www.youtube.com/watch?v=X6txCbt2nFA
+
+**YT Setup guide (non-IntelliJ):** https://www.youtube.com/watch?v=-atblwgc63E
