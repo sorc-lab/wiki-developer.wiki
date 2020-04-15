@@ -9,3 +9,7 @@
 **YT Setup guide (non-IntelliJ):** https://www.youtube.com/watch?v=-atblwgc63E
 
 **Wiki vs gh-pages**: https://stackoverflow.com/questions/31969868/how-to-store-github-wiki-as-part-of-source
+
+**Check WSL version and install WSL2**
+`wsl -l -v` (in PowerShell). If it returns errors, then WSL1 is installed. Uninstall (???) and install WSL2
+https://scotch.io/bar-talk/trying-the-new-wsl-2-its-fast-windows-subsystem-for-linux
