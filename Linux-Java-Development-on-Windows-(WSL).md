@@ -7,3 +7,5 @@
 **How to make Intellij Idea Windows font to look like Mac OS X**: https://www.youtube.com/watch?v=X6txCbt2nFA
 
 **YT Setup guide (non-IntelliJ):** https://www.youtube.com/watch?v=-atblwgc63E
+
+**Wiki vs gh-pages**: https://stackoverflow.com/questions/31969868/how-to-store-github-wiki-as-part-of-source
