@@ -13,3 +13,6 @@
 **Check WSL version and install WSL2**
 `wsl -l -v` (in PowerShell). If it returns errors, then WSL1 is installed. Uninstall (???) and install WSL2
 https://scotch.io/bar-talk/trying-the-new-wsl-2-its-fast-windows-subsystem-for-linux
+
+**Convert existing WSL1 Ubuntu installed to WSL2**
+`wsl --set-version <Linux Distro name> 2` (NOTE: You see installed distros via `wsl -l -v` in Windows cmd prompt)
