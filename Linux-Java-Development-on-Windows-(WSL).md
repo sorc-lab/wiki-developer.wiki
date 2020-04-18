@@ -38,3 +38,5 @@ Note: Set version command didn't work at time of writing this.
 ## Uninstall existing distros (upgrade command doesn't work)
 Search "Ubuntu" in windows, Rclick -> Uninstall (if previously installed this way)
 Check that it was removed from WSL2
+
+Set WSL2 to be the default architecture: `wsl --set-default-version 2`
