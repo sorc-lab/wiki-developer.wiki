@@ -76,4 +76,5 @@ Once vs code boots up, press `Ctrl + ~` to get better command prompt than defaul
 **TODO**: Install Docker + hello world. Download spring boot hello world app and run via Docker + Docker compose. DONE!    
 
 **TODO**: Follow these links to sort out a temporary work around to handle IntelliJ lack of WSL2 support    
-          https://stackoverflow.com/questions/52852105/should-i-tell-intellij-that-my-wsl-filesystem-is-case-sensitive
+          https://stackoverflow.com/questions/52852105/should-i-tell-intellij-that-my-wsl-filesystem-is-case-sensitive    
+          Also, https://www.reddit.com/r/bashonubuntuonwindows/comments/76sn72/should_i_work_with_intellij_on_wsl/
