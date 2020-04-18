@@ -36,3 +36,5 @@ PS C:\WINDOWS\system32> wsl -l -v
 Note: Set version command didn't work at time of writing this.
 
 ## Uninstall existing distros (upgrade command doesn't work)
+Search "Ubuntu" in windows, Rclick -> Uninstall (if previously installed this way)
+Check that it was removed from WSL2
