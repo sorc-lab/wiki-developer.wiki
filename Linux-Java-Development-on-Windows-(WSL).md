@@ -56,3 +56,7 @@ Search windows for "ubuntu" and install.
 Full Ubuntu on WSL install instructions: https://wiki.ubuntu.com/WSL
 
 Use wiki link for Ubuntu 18.04 LTS from Microsoft store.
+
+Launch ubuntu to test it.
+
+Set Ubuntu 18 as WSL2 default distro/VM: `wslconfig /setdefault Ubuntu-18.04`
