@@ -18,3 +18,8 @@ https://scotch.io/bar-talk/trying-the-new-wsl-2-its-fast-windows-subsystem-for-l
 `wsl --set-version <Linux Distro name> 2` (NOTE: You see installed distros via `wsl -l -v` in Windows cmd prompt)
 NOTE: Inside WSL2 linux cmd prompt you can exec `explorer.exe .` and it will popup a Windows file explorer window.
 WSL2 uses Hyper-V to run the actual linux kernel inside windows, not just in a compatability layer/subsystem like in WSL1. WSL2 uses a virtual hard disk and does not have to do any NTFS conversion or whatever when reading and writing files. For this reason, it is more performant, especially if files that are read and written to exist in the WSL2 root filesystem.
+
+## Install WSL2
+Follow Windows instructions. 2020/04/18 required to be a member of Windows Insider program.
+Test correct Windows version in command prompt:
+`ver` -> should return `Microsoft Windows [Version 10.0.19041.207]` (Note: Need to research minimum version for WSL2)
