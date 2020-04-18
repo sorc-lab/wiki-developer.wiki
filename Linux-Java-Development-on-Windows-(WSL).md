@@ -52,3 +52,7 @@ Google WSL2 update and download the update .exe file from Windows. `wsl_update_x
 Note: `wsl -l -v` is same as `wsl --list --verbose`
 
 Search windows for "ubuntu" and install.
+
+Full Ubuntu on WSL install instructions: https://wiki.ubuntu.com/WSL
+
+Use wiki link for Ubuntu 18.04 LTS from Microsoft store.
