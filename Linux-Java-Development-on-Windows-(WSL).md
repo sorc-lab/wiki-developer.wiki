@@ -60,3 +60,9 @@ Use wiki link for Ubuntu 18.04 LTS from Microsoft store.
 Launch ubuntu to test it.
 
 Set Ubuntu 18 as WSL2 default distro/VM: `wslconfig /setdefault Ubuntu-18.04`
+
+## VS Code
+Best way to install WSL2 VS code and run it:
+`cd ~`
+`code .`
+Above instructions will cause ubuntu to automatically install vs code and launch it.
