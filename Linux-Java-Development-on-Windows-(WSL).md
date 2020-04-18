@@ -23,3 +23,16 @@ WSL2 uses Hyper-V to run the actual linux kernel inside windows, not just in a c
 Follow Windows instructions. 2020/04/18 required to be a member of Windows Insider program.
 Test correct Windows version in command prompt:
 `ver` -> should return `Microsoft Windows [Version 10.0.19041.207]` (Note: Need to research minimum version for WSL2)
+
+Check existing WSL2 installed distros: `wsl -l -v`
+Should return a list:
+```
+PS C:\WINDOWS\system32> wsl -l -v
+  NAME            STATE           VERSION
+* Legacy          Stopped         1
+  Ubuntu-18.04    Stopped         1
+```
+
+Note: Set version command didn't work at time of writing this.
+
+## Uninstall existing distros (upgrade command doesn't work)
