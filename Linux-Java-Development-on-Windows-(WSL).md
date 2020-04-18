@@ -40,3 +40,5 @@ Search "Ubuntu" in windows, Rclick -> Uninstall (if previously installed this wa
 Check that it was removed from WSL2
 
 Set WSL2 to be the default architecture: `wsl --set-default-version 2`
+Returned: `Please enable the Virtual Machine Platform Windows feature and ensure virtualization is enabled in the BIOS.
+For information please visit https://aka.ms/wsl2-install`
