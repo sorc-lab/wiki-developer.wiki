@@ -66,3 +66,11 @@ Best way to install WSL2 VS code and run it:
 `cd ~`
 `code .`
 Above instructions will cause ubuntu to automatically install vs code and launch it.
+Once vs code boots up, press `Ctrl + ~` to get better command prompt than default Ubuntu one that comes with windows.
+
+**TODO**: Install Python3
+**TODO**: Install OpenJDK
+**TODO**: Install Maven
+**TODO**: Setup IntelliJ to run on WSL2
+**TODO**: Configure IntelliJ IDE to work with Git and have proper line endings etc. Complete the document.
+**TODO**: Install Docker + hello world. Download spring boot hello world app and run via Docker + Docker compose. DONE!
