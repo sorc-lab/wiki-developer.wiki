@@ -48,3 +48,7 @@ Run in PowerShell -> `Enable-WindowsOptionalFeature -Online -FeatureName Virtual
 Note: Running the set default command returned this after restart: `WSL 2 requires an update to its kernel component. For information please visit https://aka.ms/wsl2kernel`
 
 Google WSL2 update and download the update .exe file from Windows. `wsl_update_x64.exe`
+
+Note: `wsl -l -v` is same as `wsl --list --verbose`
+
+Search windows for "ubuntu" and install.
