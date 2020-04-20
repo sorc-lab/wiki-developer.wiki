@@ -68,13 +68,19 @@ Best way to install WSL2 VS code and run it:
 Above instructions will cause ubuntu to automatically install vs code and launch it.
 Once vs code boots up, press `Ctrl + ~` to get better command prompt than default Ubuntu one that comes with windows.
 
-**TODO**: Install Python3    
-**TODO**: Install OpenJDK    
-**TODO**: Install Maven    
-**TODO**: Setup IntelliJ to run on WSL2    
-**TODO**: Configure IntelliJ IDE to work with Git and have proper line endings etc. Complete the document.    
-**TODO**: Install Docker + hello world. Download spring boot hello world app and run via Docker + Docker compose. DONE!    
-
 **TODO**: Follow these links to sort out a temporary work around to handle IntelliJ lack of WSL2 support    
           https://stackoverflow.com/questions/52852105/should-i-tell-intellij-that-my-wsl-filesystem-is-case-sensitive    
           Also, https://www.reddit.com/r/bashonubuntuonwindows/comments/76sn72/should_i_work_with_intellij_on_wsl/
+
+## WSL2 Java Dev. Env
+1. Install OpenJDK 13
+2. Install Maven
+3. Create case-sensitive directory on Windows mounted drive, not WSL2 root file system. (bad but no other option since IntelliJ lacks WSL2 support like VS Code has.)
+4. Configure WSL2 to allow Windows to keep the Linux permissions set within WSL2 environment.
+5. Configure IntelliJ to use LF instead of CRLF line endings.
+6. Configure IntelliJ to use OSX-like fonts. (Make sure this is an improvement of the current font settings)
+7. Create hello world Spring boot app w/ Spring Initialzr (hit an API endpoint with postman). Build and run with Maven. Configure and run JUnit test as well.
+8. Install and configure Docker and docker-compose (run hello-world container)
+9. Install psql and PGAdmin
+10. Wire up PostgreSQL maven dependencies and setup local script to spin up DB via docker-compose
+11. Wire up hello world API to have a POST to create DB entry in a DB table. Write tests for Entity class as well.
