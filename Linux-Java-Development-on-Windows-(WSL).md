@@ -155,7 +155,8 @@ $ mvn -version
 NOTE: JAVA_HOME should point to a JDK not a JRE
 Fix $JAVA_HOME from recent configuration:
 `$JAVA_HOME/bin/javac -version` should return "javac 1.X.0_XX" not: "No such file or directory"
-To find java install location run `which java` -> "/usr/bin/java"
+Set ~/.bashrc $JAVE_HOME path to `export JAVA_HOME=/usr/lib/jvm/java-13-openjdk-amd64`
+Should allow maven to run via `mvn -version`
 
 3. Create case-sensitive directory on Windows mounted drive, not WSL2 root file system. (bad but no other option since IntelliJ lacks WSL2 support like VS Code has.)
 4. Configure WSL2 to allow Windows to keep the Linux permissions set within WSL2 environment.
