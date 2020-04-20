@@ -161,6 +161,8 @@ Should allow maven to run via `mvn -version`
 NOTE: Maven seems to be using its previously installed version on `/mnt/c/Program Files` which will cause it to run 
       slowly, and ideally we don't want anything running on Windows unless we have to. Need to fix its path somehow.
 
+Uninstall Windows version of Maven. Find where maven version on WSL is installed, if it exists, or follow these instructions to install manually in opt: https://www.vultr.com/docs/how-to-install-apache-maven-on-ubuntu-16-04?gclid=CjwKCAjwkPX0BRBKEiwA7THxiPkVW-rwrNXvYTZdOx73-GMbrlJ8ZMpGvZPEDHv9Cfs0PYjsAOW69xoCwBcQAvD_BwE
+
 3. Create case-sensitive directory on Windows mounted drive, not WSL2 root file system. (bad but no other option since IntelliJ lacks WSL2 support like VS Code has.)
 4. Configure WSL2 to allow Windows to keep the Linux permissions set within WSL2 environment.
 5. Configure IntelliJ to use LF instead of CRLF line endings.
