@@ -158,6 +158,9 @@ Fix $JAVA_HOME from recent configuration:
 Set ~/.bashrc $JAVE_HOME path to `export JAVA_HOME=/usr/lib/jvm/java-13-openjdk-amd64`
 Should allow maven to run via `mvn -version`
 
+NOTE: Maven seems to be using its previously installed version on `/mnt/c/Program Files` which will cause it to run 
+      slowly, and ideally we don't want anything running on Windows unless we have to. Need to fix its path somehow.
+
 3. Create case-sensitive directory on Windows mounted drive, not WSL2 root file system. (bad but no other option since IntelliJ lacks WSL2 support like VS Code has.)
 4. Configure WSL2 to allow Windows to keep the Linux permissions set within WSL2 environment.
 5. Configure IntelliJ to use LF instead of CRLF line endings.
