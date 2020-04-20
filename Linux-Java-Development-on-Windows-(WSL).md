@@ -110,6 +110,7 @@ NOTE: This runs into an issue with not being able to connect to snap store. This
 2. Re-launch Ubuntu
 3. Remove lxd with: sudo dpkg --force depends -P lxd; sudo dpkg --force depends -P lxd-client
 4. Finish with sudo apt upgrade
+NOTE: Upgrade hung at 98% "Installing new version of config file /etc/lvm/lvm.conf ..."
 ```
 
 ### Install OpenJDK 13
