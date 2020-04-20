@@ -147,7 +147,16 @@ $ echo $JAVA_HOME
 /usr/lib/jvm/java-13-openjdk-amd64/jre/bin/java
 ```
 
-2. Install Maven
+### Install Maven
+```
+$ sudo apt install maven
+$ mvn -version
+```
+NOTE: JAVA_HOME should point to a JDK not a JRE
+Fix $JAVA_HOME from recent configuration:
+`$JAVA_HOME/bin/javac -version` should return "javac 1.X.0_XX" not: "No such file or directory"
+To find java install location run `which java` -> "/usr/bin/java"
+
 3. Create case-sensitive directory on Windows mounted drive, not WSL2 root file system. (bad but no other option since IntelliJ lacks WSL2 support like VS Code has.)
 4. Configure WSL2 to allow Windows to keep the Linux permissions set within WSL2 environment.
 5. Configure IntelliJ to use LF instead of CRLF line endings.
