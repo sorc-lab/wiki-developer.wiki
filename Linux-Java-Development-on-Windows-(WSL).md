@@ -73,7 +73,37 @@ Once vs code boots up, press `Ctrl + ~` to get better command prompt than defaul
           Also, https://www.reddit.com/r/bashonubuntuonwindows/comments/76sn72/should_i_work_with_intellij_on_wsl/
 
 ## WSL2 Java Dev. Env
-1. Install OpenJDK 13
+
+### Install OpenJDK 13
+```
+$ sudo apt install openjdk-13-jdk
+
+$ java -version
+openjdk version "13" 2019-09-17
+OpenJDK Runtime Environment (build 13+13-Ubuntu-0ubunt1)
+OpenJDK 64-Bit Server VM (build 13+13-Ubuntu-0ubunt1, mixed mode, sharing)
+
+$ sudo update-alternatives --config java
+There are 2 choices for alternative java (providing /usr/bin/java).
+Selection Path Priority Status
+------------------------------------------------------------
+* 0 /usr/lib/jvm/java-13-openjdk-amd64/bin/java 1211 auto mode
+1 /usr/lib/jvm/java-11-openjdk-amd64/bin/java 1111 manual mode
+2 /usr/lib/jvm/java-13-openjdk-amd64/bin/java 1211 manual mode
+
+$ export JAVA_HOME=/usr/lib/jvm/java-13-openjdk-amd64/bin/java
+
+$ echo $JAVA_HOME
+/usr/lib/jvm/java-13-openjdk-amd64/bin/java
+
+$ vim ~/.bash_profile
+Add this line: export JAVA_HOME=/usr/lib/jvm/java-13-openjdk-amd64/jre/bin/java
+then, run: $ source ~/.bash_profile
+
+$ echo $JAVA_HOME
+/usr/lib/jvm/java-13-openjdk-amd64/jre/bin/java
+```
+
 2. Install Maven
 3. Create case-sensitive directory on Windows mounted drive, not WSL2 root file system. (bad but no other option since IntelliJ lacks WSL2 support like VS Code has.)
 4. Configure WSL2 to allow Windows to keep the Linux permissions set within WSL2 environment.
