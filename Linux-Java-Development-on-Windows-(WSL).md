@@ -74,6 +74,37 @@ Once vs code boots up, press `Ctrl + ~` to get better command prompt than defaul
 
 ## WSL2 Java Dev. Env
 
+### Upgrade Ubuntu 18 to 19
+```
+$ sudo apt update 
+$ sudo apt upgrade
+$ sudo apt dist-upgrade
+
+$ sudo apt autoremove
+
+Configure the release upgrader. Open and edit the /etc/update-manager/release-upgrades file and ensure that the Prompt variable is set to normal.
+
+# Default behavior for the release upgrader.
+
+[DEFAULT]
+# Default prompting behavior, valid options:
+#
+#  never  - Never check for a new release.
+#  normal - Check to see if a new release is available.  If more than one new
+#           release is found, the release upgrader will attempt to upgrade to
+#           the release that immediately succeeds the currently-running
+#           release.
+#  lts    - Check to see if a new LTS release is available.  The upgrader
+#           will attempt to upgrade to the first LTS release available after
+#           the currently-running one.  Note that this option should not be
+#           used if the currently-running release is not itself an LTS
+#           release, since in that case the upgrader won't be able to
+#           determine if a newer release is available.
+Prompt=normal
+
+$ sudo do-release-upgrade
+```
+
 ### Install OpenJDK 13
 ```
 $ sudo apt-get update -y && sudo apt-get upgrade -y
