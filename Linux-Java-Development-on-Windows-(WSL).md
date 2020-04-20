@@ -76,6 +76,8 @@ Once vs code boots up, press `Ctrl + ~` to get better command prompt than defaul
 
 ### Install OpenJDK 13
 ```
+$ sudo apt-get update -y && sudo apt-get upgrade -y
+
 $ sudo apt install openjdk-13-jdk
 
 $ java -version
