@@ -112,6 +112,7 @@ NOTE: This runs into an issue with not being able to connect to snap store. This
 4. Finish with sudo apt upgrade
 NOTE: Upgrade hung at 98% "Installing new version of config file /etc/lvm/lvm.conf ..."
       Search Ubuntu in windows search start menu. Select Ubuntu LTS -> App Settings -> Repair.
+      Re-ran the upgrade and it didn't error out. cat /etc/os-release shows 19.10 and everything seems fine.
 ```
 
 ### Install OpenJDK 13
@@ -138,9 +139,9 @@ $ export JAVA_HOME=/usr/lib/jvm/java-13-openjdk-amd64/bin/java
 $ echo $JAVA_HOME
 /usr/lib/jvm/java-13-openjdk-amd64/bin/java
 
-$ vim ~/.bash_profile
+$ vim ~/.bashrc
 Add this line: export JAVA_HOME=/usr/lib/jvm/java-13-openjdk-amd64/jre/bin/java
-then, run: $ source ~/.bash_profile
+then, run: $ source ~/.bashrc
 
 $ echo $JAVA_HOME
 /usr/lib/jvm/java-13-openjdk-amd64/jre/bin/java
