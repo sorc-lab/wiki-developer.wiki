@@ -103,6 +103,13 @@ Configure the release upgrader. Open and edit the /etc/update-manager/release-up
 Prompt=normal
 
 $ sudo do-release-upgrade
+NOTE: This runs into an issue with not being able to connect to snap store. This is a known WSL issue. Follow below 
+      instructions to get around this.
+
+1. Abort the do-release-upgrade script
+2. Re-launch Ubuntu
+3. Remove lxd with: sudo dpkg --force depends -P lxd; sudo dpkg --force depends -P lxd-client
+4. Finish with sudo apt upgrade
 ```
 
 ### Install OpenJDK 13
