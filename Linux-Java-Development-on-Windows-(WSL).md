@@ -163,7 +163,21 @@ NOTE: Maven seems to be using its previously installed version on `/mnt/c/Progra
 
 Uninstall Windows version of Maven. Find where maven version on WSL is installed, if it exists, or follow these instructions to install manually in opt: https://www.vultr.com/docs/how-to-install-apache-maven-on-ubuntu-16-04?gclid=CjwKCAjwkPX0BRBKEiwA7THxiPkVW-rwrNXvYTZdOx73-GMbrlJ8ZMpGvZPEDHv9Cfs0PYjsAOW69xoCwBcQAvD_BwE
 
-3. Create case-sensitive directory on Windows mounted drive, not WSL2 root file system. (bad but no other option since IntelliJ lacks WSL2 support like VS Code has.)
+NOTE: Logged back in a day later and maven fixed itself. It's pointing at its own WSL2 version now:
+```
+sorc@SORC-WORK01:/mnt/d$ mvn -version
+Apache Maven 3.6.1
+Maven home: /usr/share/maven
+Java version: 13, vendor: Private Build, runtime: /usr/lib/jvm/java-13-openjdk-amd64
+Default locale: en, platform encoding: UTF-8
+OS name: "linux", version: "4.19.84-microsoft-standard", arch: "amd64", family: "unix"
+```
+
+### Create case-sensitive directory on Windows
+Create case-sensitive directory on Windows mounted drive, not WSL2 root file system. (bad but no other option since IntelliJ lacks WSL2 support like VS Code has.)
+
+
+
 4. Configure WSL2 to allow Windows to keep the Linux permissions set within WSL2 environment.
 5. Configure IntelliJ to use LF instead of CRLF line endings.
 6. Configure IntelliJ to use OSX-like fonts. (Make sure this is an improvement of the current font settings)
