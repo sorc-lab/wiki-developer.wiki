@@ -187,7 +187,12 @@ Unfortunately, this leaves you with files that can’t be accessed by Windows ap
 **---------------------------------------------------------------------------------------------------------------------**
 
 Check if directory is case-sensitive:
-`fsutil.exe file queryCaseSensitiveInfo <path>`
+```
+fsutil.exe file queryCaseSensitiveInfo /mnt/d/VM
+Case sensitive attribute on directory D:\VM is disabled.
+```
+
+`fsutil.exe file setCaseSensitiveInfo sorc-lab enable`
 
 
 
