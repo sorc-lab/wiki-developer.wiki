@@ -194,6 +194,12 @@ Case sensitive attribute on directory D:\VM is disabled.
 
 `fsutil.exe file setCaseSensitiveInfo sorc-lab enable`
 
+Link explains how to set WSL config to set default values when creating dirs: https://devblogs.microsoft.com/commandline/per-directory-case-sensitivity-and-wsl/
+
+For this example, I just want one case-sensitive directory that I will put all projects in so for me this is just a one time thing and won't need a global config setting for future directories, because all directories created in the sorc-lab directory will automatically be case-sensitive anyways.
+
+NOTE: I will also not be accessing this directory from Windows, but I will be opening these files in IntelliJ.
+
 
 
 4. Configure WSL2 to allow Windows to keep the Linux permissions set within WSL2 environment.
