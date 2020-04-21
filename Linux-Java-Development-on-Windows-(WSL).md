@@ -200,9 +200,12 @@ For this example, I just want one case-sensitive directory that I will put all p
 
 NOTE: I will also not be accessing this directory from Windows, but I will be opening these files in IntelliJ.
 
+### Configure WSL2 to allow Windows to keep the Linux permissions set within WSL2 environment.
 
+https://devblogs.microsoft.com/commandline/automatically-configuring-wsl/
 
-4. Configure WSL2 to allow Windows to keep the Linux permissions set within WSL2 environment.
+**TODO**: Follow link above to set config to keep WSL permissions.
+
 5. Configure IntelliJ to use LF instead of CRLF line endings.
 6. Configure IntelliJ to use OSX-like fonts. (Make sure this is an improvement of the current font settings)
 7. Create hello world Spring boot app w/ Spring Initialzr (hit an API endpoint with postman). Build and run with Maven. Configure and run JUnit test as well.
