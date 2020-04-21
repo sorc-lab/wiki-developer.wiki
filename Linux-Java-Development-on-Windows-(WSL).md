@@ -176,6 +176,19 @@ OS name: "linux", version: "4.19.84-microsoft-standard", arch: "amd64", family: 
 ### Create case-sensitive directory on Windows
 Create case-sensitive directory on Windows mounted drive, not WSL2 root file system. (bad but no other option since IntelliJ lacks WSL2 support like VS Code has.)
 
+NOTE: Test if `/mnt/<drive>` is case-sensitive already. `mkdir tmp`, then try to `mkdir TMP` and if it says directory 
+      already exists, then it's not case-sensitive
+
+**below taken from https://devblogs.microsoft.com/commandline/per-directory-case-sensitivity-and-wsl/**
+**---------------------------------------------------------------------------------------------------------------------**
+The Windows Subsystem for Linux uses another mechanism, which itself bypasses that registry key, allowing us to perform case sensitive file system operations. This is what allows Linux applications running in WSL to use file names that differ only by case, just like they can on real Linux, even with that global registry key set.
+
+Unfortunately, this leaves you with files that can’t be accessed by Windows applications. While you could change the global registry key, that still would only work for those applications that use FILE_FLAG_POSIX_SEMANTICS, and this would change the behavior for all files on all drives, which may not be intended and may break some applications.
+**---------------------------------------------------------------------------------------------------------------------**
+
+Check if directory is case-sensitive:
+`fsutil.exe file queryCaseSensitiveInfo <path>`
+
 
 
 4. Configure WSL2 to allow Windows to keep the Linux permissions set within WSL2 environment.
