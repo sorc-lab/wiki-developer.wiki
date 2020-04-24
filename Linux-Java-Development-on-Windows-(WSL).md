@@ -208,6 +208,30 @@ Note: This is a much more straight forward doc: https://www.turek.dev/post/fix-w
 
 **TODO**: Follow link above to set config to keep WSL permissions.
 
+**Before**
+```
+sorc@SORC-WORK01:/mnt/d$ ls -la
+ls: Config.Msi: Permission denied
+ls: 'System Volume Information': Permission denied
+total 4
+drwxrwxrwx 1 sorc sorc  512 Jun 19  2018 '$RECYCLE.BIN'
+drwxrwxrwx 1 sorc sorc  512 Apr 24 09:02  .
+drwxr-xr-x 7 root root 4096 Apr 18 10:03  ..
+drwxrwxrwx 1 sorc sorc  512 Mar 16 20:10  ActionRPGInventorySystem
+d--x--x--x 1 sorc sorc  512 Apr  6 08:18  Config.Msi
+drwxrwxrwx 1 sorc sorc  512 Feb 24 22:32  EtherealLegends
+drwxrwxrwx 1 sorc sorc  512 Mar 21 08:58  HashBang
+drwxrwxrwx 1 sorc sorc  512 Apr  6 08:18 'Program Files'
+drwxrwxrwx 1 sorc sorc  512 Apr  6 08:59 'Program Files (x86)'
+drwxrwxrwx 1 sorc sorc  512 Apr  6 08:15  ProgramData
+drwxrwxrwx 1 sorc sorc  512 Oct 28  2018  Recovery
+d--x--x--x 1 sorc sorc  512 Oct 18  2019 'System Volume Information'
+drwxrwxrwx 1 sorc sorc  512 Mar 28 15:08  VM
+drwxrwxrwx 1 sorc sorc  512 Apr 21 06:07  sorc-lab
+```
+
+Note: Recent blog article above this didn't do much. Just follow official article: https://devblogs.microsoft.com/commandline/chmod-chown-wsl-improvements/
+
 5. Configure IntelliJ to use LF instead of CRLF line endings.
 6. Configure IntelliJ to use OSX-like fonts. (Make sure this is an improvement of the current font settings)
 7. Create hello world Spring boot app w/ Spring Initialzr (hit an API endpoint with postman). Build and run with Maven. Configure and run JUnit test as well.
