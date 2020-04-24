@@ -220,8 +220,9 @@ Edit wsl.conf file (probably doesn't exist, so create it with `sudo vim /etc/wsl
 enabled = true
 options = "metadata,umask=22,fmask=11"
 ```
+Above config will set files to now show up with a comfortable permission setting of 0644 and directories with 0755 if they’re mounted under /mnt.
 
-Above config will do **TODO: Fill this out**
+Read more about wsl.conf from Microsoft to get more info.
 
 Edit ~/.profile so that files and directories are created with default permissions:
 ```
@@ -229,7 +230,7 @@ if [[ "$(umask)" = "0000" ]]; then
   umask 0022
 fi
 ```
-Without the above profile settings, files will be created with 0666 and directories with 0777.
+Without the above profile settings, files will be created with 0666 and directories with 0777 by default.
 
 
 https://www.turek.dev/post/fix-wsl-file-permissions/
