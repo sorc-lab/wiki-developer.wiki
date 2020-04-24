@@ -201,34 +201,42 @@ For this example, I just want one case-sensitive directory that I will put all p
 NOTE: I will also not be accessing this directory from Windows, but I will be opening these files in IntelliJ.
 
 ### Configure WSL2 to allow Windows to keep the Linux permissions set within WSL2 environment.
+Run the following commands for all mounted drives on Windows:
+```
+sudo umount /mnt/c
+sudo mount -t drvfs C: /mnt/c -o metadata
+```
 
-https://devblogs.microsoft.com/commandline/automatically-configuring-wsl/
+Test that it worked via: `mount -l`
+```
+C: on /mnt/c type 9p (rw,relatime,dirsync,aname=drvfs;path=C:;metadata;symlinkroot=/mnt/,mmap,access=client,msize=65536,trans=fd,rfd=3,wfd=3)
+```
+Should be able to see the `metadata` keyword in the output above.
+Note: The above mount commands will not work within VS Code terminal, must run within the WSL terminal only.
 
-Note: This is a much more straight forward doc: https://www.turek.dev/post/fix-wsl-file-permissions/
+Edit wsl.conf file (probably doesn't exist, so create it with `sudo vim /etc/wsl.conf`):
+```
+[automount]
+enabled = true
+options = "metadata,umask=22,fmask=11"
+```
+
+Above config will do **TODO: Fill this out**
+
+Edit ~/.profile so that files and directories are created with default permissions:
+```
+if [[ "$(umask)" = "0000" ]]; then
+  umask 0022
+fi
+```
+Without the above profile settings, files will be created with 0666 and directories with 0777.
+
+
+https://www.turek.dev/post/fix-wsl-file-permissions/
 
 **TODO**: Follow link above to set config to keep WSL permissions.
 
-**Before**
-```
-sorc@SORC-WORK01:/mnt/d$ ls -la
-ls: Config.Msi: Permission denied
-ls: 'System Volume Information': Permission denied
-total 4
-drwxrwxrwx 1 sorc sorc  512 Jun 19  2018 '$RECYCLE.BIN'
-drwxrwxrwx 1 sorc sorc  512 Apr 24 09:02  .
-drwxr-xr-x 7 root root 4096 Apr 18 10:03  ..
-drwxrwxrwx 1 sorc sorc  512 Mar 16 20:10  ActionRPGInventorySystem
-d--x--x--x 1 sorc sorc  512 Apr  6 08:18  Config.Msi
-drwxrwxrwx 1 sorc sorc  512 Feb 24 22:32  EtherealLegends
-drwxrwxrwx 1 sorc sorc  512 Mar 21 08:58  HashBang
-drwxrwxrwx 1 sorc sorc  512 Apr  6 08:18 'Program Files'
-drwxrwxrwx 1 sorc sorc  512 Apr  6 08:59 'Program Files (x86)'
-drwxrwxrwx 1 sorc sorc  512 Apr  6 08:15  ProgramData
-drwxrwxrwx 1 sorc sorc  512 Oct 28  2018  Recovery
-d--x--x--x 1 sorc sorc  512 Oct 18  2019 'System Volume Information'
-drwxrwxrwx 1 sorc sorc  512 Mar 28 15:08  VM
-drwxrwxrwx 1 sorc sorc  512 Apr 21 06:07  sorc-lab
-```
+
 
 Note: Recent blog article above this didn't do much. Just follow official article: https://devblogs.microsoft.com/commandline/chmod-chown-wsl-improvements/
 
