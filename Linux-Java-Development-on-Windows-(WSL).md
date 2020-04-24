@@ -204,6 +204,8 @@ NOTE: I will also not be accessing this directory from Windows, but I will be op
 
 https://devblogs.microsoft.com/commandline/automatically-configuring-wsl/
 
+Note: This is a much more straight forward doc: https://www.turek.dev/post/fix-wsl-file-permissions/
+
 **TODO**: Follow link above to set config to keep WSL permissions.
 
 5. Configure IntelliJ to use LF instead of CRLF line endings.
