@@ -265,7 +265,7 @@ https://stackoverflow.com/questions/43666009/using-git-in-windows-subsystem-for-
 
 **TODO**: Review these steps. Should not mess with unit tests, as will be covered later. Just do DB hello world and CRUD operations.
 
-6. Configure IntelliJ to use OSX-like fonts. (Make sure this is an improvement of the current font settings)
+6. Configure IntelliJ to use OSX-like fonts. (Make sure this is an improvement of the current font settings): https://www.youtube.com/watch?v=X6txCbt2nFA
 7. Create hello world Spring boot app w/ Spring Initialzr (hit an API endpoint with postman). Build and run with Maven. Configure and run JUnit test as well.
 8. Install psql and PGAdmin
 9. Install and configure Docker and docker-compose (run hello-world container)
