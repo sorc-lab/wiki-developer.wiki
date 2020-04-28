@@ -248,11 +248,14 @@ sudo apt install dos2unix
 find . -type f -exec dos2unix {} \;
 ```
 
+Make sure IntelliJ Git root is set to use path to Git in WSL2 and not the Git binary installed on windows Host sytem.
+Settings->Version Control->Path to Git executable: 
+
 NOTE: Not going to cover setting up Windows Git to handle CRLF to LF conversion on commit, because we shouldn't need that ever. With WSL2, all Linux apps will be developed in LF IntelliJ IDE, and Windows apps, ie UE4 C++ projects will want to remain CRLF inside Visual Studio etc, and text editor VS Code can be used in Windows or WSL2 and toggle to whatever it needs for each file specifically.
 
 6. Configure IntelliJ to use OSX-like fonts. (Make sure this is an improvement of the current font settings)
 7. Create hello world Spring boot app w/ Spring Initialzr (hit an API endpoint with postman). Build and run with Maven. Configure and run JUnit test as well.
-8. Install and configure Docker and docker-compose (run hello-world container)
-9. Install psql and PGAdmin
+8. Install psql and PGAdmin
+9. Install and configure Docker and docker-compose (run hello-world container)
 10. Wire up PostgreSQL maven dependencies and setup local script to spin up DB via docker-compose
 11. Wire up hello world API to have a POST to create DB entry in a DB table. Write tests for Entity class as well.
