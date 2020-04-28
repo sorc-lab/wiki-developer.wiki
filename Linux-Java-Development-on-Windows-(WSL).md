@@ -232,16 +232,18 @@ fi
 ```
 Without the above profile settings, files will be created with 0666 and directories with 0777 by default.
 
-
 https://www.turek.dev/post/fix-wsl-file-permissions/
-
-**TODO**: Follow link above to set config to keep WSL permissions.
-
+https://devblogs.microsoft.com/commandline/chmod-chown-wsl-improvements/
 
 
-Note: Recent blog article above this didn't do much. Just follow official article: https://devblogs.microsoft.com/commandline/chmod-chown-wsl-improvements/
+### Configure IntelliJ to use LF instead of CRLF line endings.
 
-5. Configure IntelliJ to use LF instead of CRLF line endings.
+To set default line ending for all new files: go to Settings/Preferences | Editor | Code Style and change Line separator (for new files) option to the desired style (e.g. Unix and OS X (\n)).
+
+To change for individual file: File->Line separators, or select in bottom right IDE system tray.
+
+
+
 6. Configure IntelliJ to use OSX-like fonts. (Make sure this is an improvement of the current font settings)
 7. Create hello world Spring boot app w/ Spring Initialzr (hit an API endpoint with postman). Build and run with Maven. Configure and run JUnit test as well.
 8. Install and configure Docker and docker-compose (run hello-world container)
