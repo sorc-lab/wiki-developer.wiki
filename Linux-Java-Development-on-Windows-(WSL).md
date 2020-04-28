@@ -260,6 +260,7 @@ NOTE: Not going to cover setting up Windows Git to handle CRLF to LF conversion 
 **Potential solutions**:
 https://stackoverflow.com/questions/43666009/using-git-in-windows-subsystem-for-linux-through-intellij
 
+**NOTE**: The above issue is actually being caused by changing the file permissions in WSL2 and Windows Git bash is detecting that change. I'll solve this on Windows side to get the diff to go away and resolve these issues later. This won't happen (hopefully) on new WSL2 projects under IntelliJ. This needs to be resolved but I'll punt on this as I do not want to introduce more hacks, but IntelliJ should be setup to support WSL2.
 
 
 **TODO**: Review these steps. Should not mess with unit tests, as will be covered later. Just do DB hello world and CRUD operations.
