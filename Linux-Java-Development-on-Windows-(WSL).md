@@ -253,6 +253,15 @@ Settings->Version Control->Path to Git executable:
 
 NOTE: Not going to cover setting up Windows Git to handle CRLF to LF conversion on commit, because we shouldn't need that ever. With WSL2, all Linux apps will be developed in LF IntelliJ IDE, and Windows apps, ie UE4 C++ projects will want to remain CRLF inside Visual Studio etc, and text editor VS Code can be used in Windows or WSL2 and toggle to whatever it needs for each file specifically.
 
+**OPTIONAL**: Install IntelliJ plugin Native Terminal. Supports WSL terminal from IDE. I just use VS Code terminal.
+
+**TODO**: IntelliJ is using Windows Git binary and is showing incorrect files showing as edited when WSL2 Git does not report this. This needs to be solved, but a hack is necessary since IntelliJ doesn't support WSL2 yet.
+
+**Potential solutions**:
+https://stackoverflow.com/questions/43666009/using-git-in-windows-subsystem-for-linux-through-intellij
+
+
+
 **TODO**: Review these steps. Should not mess with unit tests, as will be covered later. Just do DB hello world and CRUD operations.
 
 6. Configure IntelliJ to use OSX-like fonts. (Make sure this is an improvement of the current font settings)
