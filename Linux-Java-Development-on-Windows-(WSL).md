@@ -242,7 +242,8 @@ To set default line ending for all new files: go to Settings/Preferences | Edito
 
 To change for individual file: File->Line separators, or select in bottom right IDE system tray.
 
-TODO: Convert existing dpk-sim project (CRLF) to LF. https://support.nesi.org.nz/hc/en-gb/articles/218032857-Converting-from-Windows-style-to-UNIX-style-line-endings
+Convert existing dpk-sim project (CRLF) to LF:
+`find . -type f -exec dos2unix {} \;`
 
 NOTE: Not going to cover setting up Windows Git to handle CRLF to LF conversion on commit, because we shouldn't need that ever. With WSL2, all Linux apps will be developed in LF IntelliJ IDE, and Windows apps, ie UE4 C++ projects will want to remain CRLF inside Visual Studio etc, and text editor VS Code can be used in Windows or WSL2 and toggle to whatever it needs for each file specifically.
 
