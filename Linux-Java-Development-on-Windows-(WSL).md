@@ -265,6 +265,8 @@ https://stackoverflow.com/questions/43666009/using-git-in-windows-subsystem-for-
 
 **TODO**: Review these steps. Should not mess with unit tests, as will be covered later. Just do DB hello world and CRUD operations.
 
+**NOTE**: Explain that IntelliJ will still need to point at a Windows Java 11 install binary, but all builds will be done via WSL2 terminal that runs OpenJDK13 and will be compatible, or shouldn't matter since we will not build within Windows IntelliJ anyways.
+
 6. Configure IntelliJ to use OSX-like fonts. (Make sure this is an improvement of the current font settings): https://www.youtube.com/watch?v=X6txCbt2nFA
 7. Create hello world Spring boot app w/ Spring Initialzr (hit an API endpoint with postman). Build and run with Maven. Configure and run JUnit test as well.
 8. Install psql and PGAdmin
