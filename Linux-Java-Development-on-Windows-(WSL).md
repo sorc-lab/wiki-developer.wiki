@@ -262,14 +262,30 @@ https://stackoverflow.com/questions/43666009/using-git-in-windows-subsystem-for-
 
 **NOTE**: The above issue is actually being caused by changing the file permissions in WSL2 and Windows Git bash is detecting that change. I'll solve this on Windows side to get the diff to go away and resolve these issues later. This won't happen (hopefully) on new WSL2 projects under IntelliJ. This needs to be resolved but I'll punt on this as I do not want to introduce more hacks, but IntelliJ should be setup to support WSL2.
 
-
-**TODO**: Review these steps. Should not mess with unit tests, as will be covered later. Just do DB hello world and CRUD operations.
-
 **NOTE**: Explain that IntelliJ will still need to point at a Windows Java 11 install binary, but all builds will be done via WSL2 terminal that runs OpenJDK13 and will be compatible, or shouldn't matter since we will not build within Windows IntelliJ anyways.
 
 **TODO**: Once this is all done and cleaned up. Figure out how to attach a remote debugger from Windows IntelliJ to WSL2 docker container, if that's possible.
 
-6. Configure IntelliJ to use OSX-like fonts. (Make sure this is an improvement of the current font settings): https://www.youtube.com/watch?v=X6txCbt2nFA
+### Configure IntelliJ to use OSX-like fonts.
+(Make sure this is an improvement of the current font settings): https://www.youtube.com/watch?v=X6txCbt2nFA
+
+### Spring Initializr hello world app w/ PostgreSQL docker container
+https://start.spring.io/
+Maven Project
+Spring boot 2.2.6
+Group: com.sorclab
+Artifact: hello-world
+Name: hello-world (same as Artifact usually)
+Description: Optional, can be changed later in pom.xml
+Package name: com.sorclab.hello-world (this auto fills)
+Packaging: Jar
+Java versions: Use 11 for now, since there was no Java 13 options. Also windows is running Java 11 version.
+
+Dependencies: Lombok, Spring Web, **NOTE**: PSQL dependencies are unknown, we'll add them to pom.xml manually.
+
+---
+**TODO**: Review these steps. Should not mess with unit tests, as will be covered later. Just do DB hello world and CRUD operations.
+
 7. Create hello world Spring boot app w/ Spring Initialzr (hit an API endpoint with postman). Build and run with Maven. Configure and run JUnit test as well.
 8. Install psql and PGAdmin
 9. Install and configure Docker and docker-compose (run hello-world container)
