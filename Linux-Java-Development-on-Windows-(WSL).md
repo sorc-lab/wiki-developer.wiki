@@ -314,17 +314,8 @@ Edit pom.xml file and update the java version:
 ### Install docker and setup/run PostgreSQL container
 https://hub.docker.com/_/postgres
 
-Two options for installing docker:    
-1. Follow 10+ steps to install docker-ce (official docker community)
-2. Run `sudo apt install docker.io` to get the Debian docker install package. (Sorc Lab recommended)    
-
-**NOTE**: Run `sudo apt-get update -y && sudo apt-get upgrade -y` before installing docker.
-
-Run `docker version` to test that it installed
-
-`docker pull postgres`
-
-**TODO**: Fix error `Cannot connect to the Docker daemon at unix:///var/run/docker.sock. Is the docker daemon running?`
+**TODO**: MUST install Docker on Windows host system and configure it to run in WSL2:    
+https://www.hanselman.com/blog/HowToSetUpDockerWithinWindowsSystemForLinuxWSL2OnWindows10.aspx
 
 ---
 **TODO**: Review these steps. Should not mess with unit tests, as will be covered later. Just do DB hello world and CRUD operations.    
