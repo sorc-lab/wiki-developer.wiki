@@ -316,7 +316,9 @@ https://hub.docker.com/_/postgres
 
 Two options for installing docker:    
 1. Follow 10+ steps to install docker-ce (official docker community)
-2. Run `sudo apt install docker.io` to get the Debian docker install package. (Sorc Lab recommended)
+2. Run `sudo apt install docker.io` to get the Debian docker install package. (Sorc Lab recommended)    
+
+**NOTE**: Run `sudo apt-get update -y && sudo apt-get upgrade -y` before installing docker.
 
 ---
 **TODO**: Review these steps. Should not mess with unit tests, as will be covered later. Just do DB hello world and CRUD operations.    
