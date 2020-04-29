@@ -271,6 +271,7 @@ https://stackoverflow.com/questions/43666009/using-git-in-windows-subsystem-for-
 
 ### Spring Initializr hello world app w/ PostgreSQL docker container
 https://start.spring.io/
+```
 Maven Project
 Spring boot 2.2.6
 Group: com.sorclab
@@ -282,6 +283,7 @@ Packaging: Jar
 Java versions: Use 11 for now, since there was no Java 13 options. Also windows is running Java 11 version.
 
 Dependencies: Lombok, Spring Web, **NOTE**: PSQL dependencies are unknown, we'll add them to pom.xml manually.
+```
 
 ---
 **TODO**: Review these steps. Should not mess with unit tests, as will be covered later. Just do DB hello world and CRUD operations.
