@@ -319,7 +319,7 @@ https://www.hanselman.com/blog/HowToSetUpDockerWithinWindowsSystemForLinuxWSL2On
 
 ---
 **TODO**: Review these steps. Should not mess with unit tests, as will be covered later. Just do DB hello world and CRUD operations.    
-8. Install psql and PGAdmin
-9. Install and configure Docker and docker-compose (run hello-world container)
-10. Wire up PostgreSQL maven dependencies and setup local script to spin up DB via docker-compose
+8. Install psql and PGAdmin    
+9. Install and configure Docker and docker-compose (run hello-world container)    
+10. Wire up PostgreSQL maven dependencies and setup local script to spin up DB via docker-compose    
 11. Wire up hello world API to have a POST to create DB entry in a DB table. Write tests for Entity class as well.
