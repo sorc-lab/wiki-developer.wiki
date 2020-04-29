@@ -291,10 +291,19 @@ unzip it in WSL2 instead of Windows
 `unzip hello-world.zip`    
 This will force the use of Linux file permissions and in general a best practice when dealing with WSL2. Do as much within Linux as possible to maintain compatibility and consistency.
 
----
-**TODO**: Review these steps. Should not mess with unit tests, as will be covered later. Just do DB hello world and CRUD operations.
+Open project in IntelliJ (make sure Java 11 or 13 installed in windows and project struct in IntelliJ point to proper Winsows binary).
 
-7. Create hello world Spring boot app w/ Spring Initialzr (hit an API endpoint with postman). Build and run with Maven. Configure and run JUnit test as well.
+Run in WSL2 to test.
+```
+$ cd /mnt/c/sorc-lab/hello-world
+$ mvn clean install -DskipTests && mvn spring-boot:run
+```
+
+Should build the jar and spin up the Spring boot app. If successful, will see the following line:
+`Started HelloWorldApplication in 3.946 seconds (JVM running for 4.618)`
+
+---
+**TODO**: Review these steps. Should not mess with unit tests, as will be covered later. Just do DB hello world and CRUD operations.    
 8. Install psql and PGAdmin
 9. Install and configure Docker and docker-compose (run hello-world container)
 10. Wire up PostgreSQL maven dependencies and setup local script to spin up DB via docker-compose
