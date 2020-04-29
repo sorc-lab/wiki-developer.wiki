@@ -267,6 +267,8 @@ https://stackoverflow.com/questions/43666009/using-git-in-windows-subsystem-for-
 
 **NOTE**: Explain that IntelliJ will still need to point at a Windows Java 11 install binary, but all builds will be done via WSL2 terminal that runs OpenJDK13 and will be compatible, or shouldn't matter since we will not build within Windows IntelliJ anyways.
 
+**TODO**: Once this is all done and cleaned up. Figure out how to attach a remote debugger from Windows IntelliJ to WSL2 docker container, if that's possible.
+
 6. Configure IntelliJ to use OSX-like fonts. (Make sure this is an improvement of the current font settings): https://www.youtube.com/watch?v=X6txCbt2nFA
 7. Create hello world Spring boot app w/ Spring Initialzr (hit an API endpoint with postman). Build and run with Maven. Configure and run JUnit test as well.
 8. Install psql and PGAdmin
