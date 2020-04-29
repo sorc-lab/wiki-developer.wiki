@@ -320,6 +320,12 @@ Two options for installing docker:
 
 **NOTE**: Run `sudo apt-get update -y && sudo apt-get upgrade -y` before installing docker.
 
+Run `docker version` to test that it installed
+
+`docker pull postgres`
+
+**TODO**: Fix error `Cannot connect to the Docker daemon at unix:///var/run/docker.sock. Is the docker daemon running?`
+
 ---
 **TODO**: Review these steps. Should not mess with unit tests, as will be covered later. Just do DB hello world and CRUD operations.    
 8. Install psql and PGAdmin
