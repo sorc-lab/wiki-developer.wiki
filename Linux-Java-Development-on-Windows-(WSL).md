@@ -285,6 +285,12 @@ Java versions: Use 11 for now, since there was no Java 13 options. Also windows 
 Dependencies: Lombok, Spring Web, **NOTE**: PSQL dependencies are unknown, we'll add them to pom.xml manually.
 ```
 
+Move hello-world.zip to `/mnt/c`
+unzip it in WSL2 instead of Windows
+`sudo apt install unzip`
+`unzip hello-world.zip`
+This will force the use of Linux file permissions and in general a best practice when dealing with WSL2. Do as much within Linux as possible to maintain compatibility and consistency.
+
 ---
 **TODO**: Review these steps. Should not mess with unit tests, as will be covered later. Just do DB hello world and CRUD operations.
 
