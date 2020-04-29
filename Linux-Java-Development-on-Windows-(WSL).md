@@ -293,14 +293,26 @@ This will force the use of Linux file permissions and in general a best practice
 
 Open project in IntelliJ (make sure Java 11 or 13 installed in windows and project struct in IntelliJ point to proper Winsows binary).
 
+Simple to open in IntelliJ. Browse for hello-world and open the pom.xml file within IntelliJ and `Open as project`
+
 Run in WSL2 to test.
 ```
 $ cd /mnt/c/sorc-lab/hello-world
 $ mvn clean install -DskipTests && mvn spring-boot:run
 ```
 
-Should build the jar and spin up the Spring boot app. If successful, will see the following line:
+Should build the jar and spin up the Spring boot app. If successful, will see the following line:    
 `Started HelloWorldApplication in 3.946 seconds (JVM running for 4.618)`
+
+Edit pom.xml file and update the java version:    
+```
+<properties>
+    <java.version>13</java.version>
+</properties>
+```
+
+### Install docker and setup/run PostgreSQL container
+
 
 ---
 **TODO**: Review these steps. Should not mess with unit tests, as will be covered later. Just do DB hello world and CRUD operations.    
