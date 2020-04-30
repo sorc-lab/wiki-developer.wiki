@@ -314,8 +314,7 @@ Edit pom.xml file and update the java version:
 ### Install docker and setup/run PostgreSQL container
 https://hub.docker.com/_/postgres
 
-**TODO**: MUST install Docker on Windows host system and configure it to run in WSL2:    
-https://www.hanselman.com/blog/HowToSetUpDockerWithinWindowsSystemForLinuxWSL2OnWindows10.aspx
+**NOTE**: At the time of writing this, official Docker docs for installing on Windows 10 gave instructions to download and install Docker for windows and all the installation settings that were needed to integrate with WSL2 were pre-selected by default. You should not have to do anything special other than install the latest Docker for windows executable and install it. Test it in WSL2 via `docker run hello-world`.
 
 ---
 **TODO**: Review these steps. Should not mess with unit tests, as will be covered later. Just do DB hello world and CRUD operations.    
