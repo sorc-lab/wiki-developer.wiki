@@ -324,6 +324,8 @@ docker rm $(docker ps --all -q)
 // NOTE: Need container cleanup script
 ```
 
+Download PostgreSQL image: `docker pull postgres`
+
 ---
 **TODO**: Review these steps. Should not mess with unit tests, as will be covered later. Just do DB hello world and CRUD operations.    
 8. Install psql and PGAdmin    
