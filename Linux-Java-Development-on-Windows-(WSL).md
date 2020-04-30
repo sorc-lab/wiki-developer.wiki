@@ -316,6 +316,14 @@ https://hub.docker.com/_/postgres
 
 **NOTE**: At the time of writing this, official Docker docs for installing on Windows 10 gave instructions to download and install Docker for windows and all the installation settings that were needed to integrate with WSL2 were pre-selected by default. You should not have to do anything special other than install the latest Docker for windows executable and install it. Test it in WSL2 via `docker run hello-world`.
 
+```
+docker ps
+docker images
+docker rmi <image_id>
+docker rm $(docker ps --all -q)
+// NOTE: Need container cleanup script
+```
+
 ---
 **TODO**: Review these steps. Should not mess with unit tests, as will be covered later. Just do DB hello world and CRUD operations.    
 8. Install psql and PGAdmin    
