@@ -327,8 +327,14 @@ docker rm $(docker ps --all -q)
 Download PostgreSQL image: `docker pull postgres`
 
 ---
-**TODO**: Review these steps. Should not mess with unit tests, as will be covered later. Just do DB hello world and CRUD operations.    
-8. Install psql and PGAdmin    
-9. Install and configure Docker and docker-compose (run hello-world container)    
-10. Wire up PostgreSQL maven dependencies and setup local script to spin up DB via docker-compose    
-11. Wire up hello world API to have a POST to create DB entry in a DB table. Write tests for Entity class as well.
+
+### Configure PostgreSQL w/ docker-compose
+- Setup dc file
+- Create init script
+- Demo seeding with liquibase
+- Centralize init scripts and point all future dc files to one db port
+
+### Hello World CRUD operations via Spring Boot REST API
+
+### Install psql and PGAdmin
+- Show how to query data in both psql and PGAdmin
