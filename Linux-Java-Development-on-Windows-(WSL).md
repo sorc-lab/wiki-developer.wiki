@@ -338,3 +338,5 @@ Download PostgreSQL image: `docker pull postgres`
 
 ### Install psql and PGAdmin
 - Show how to query data in both psql and PGAdmin
+
+### BONUS: Configure IntelliJ fonts and themes
