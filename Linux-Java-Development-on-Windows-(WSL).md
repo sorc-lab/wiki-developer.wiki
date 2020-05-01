@@ -329,9 +329,9 @@ Download PostgreSQL image: `docker pull postgres`
 ---
 
 ### Configure PostgreSQL w/ docker-compose
+- Hello world via Liquibase
 - Setup dc file
 - Create init script
-- Demo seeding with liquibase
 - Centralize init scripts and point all future dc files to one db port
 
 ### Hello World CRUD operations via Spring Boot REST API
