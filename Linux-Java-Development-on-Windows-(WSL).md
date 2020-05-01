@@ -339,4 +339,6 @@ Download PostgreSQL image: `docker pull postgres`
 ### Install psql and PGAdmin
 - Show how to query data in both psql and PGAdmin
 
+### Setup remote debugger IntelliJ (Windows) --> WSL2 docker container
+
 ### BONUS: Configure IntelliJ fonts and themes
