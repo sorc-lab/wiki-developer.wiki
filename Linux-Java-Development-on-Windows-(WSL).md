@@ -329,7 +329,7 @@ Download PostgreSQL image: `docker pull postgres`
 ---
 
 ### Configure PostgreSQL w/ docker-compose
-- Hello world via Liquibase
+- Hello world via Liquibase + manual docker run psql container cmd
 - Setup dc file
 - Create init script
 - Centralize init scripts and point all future dc files to one db port
