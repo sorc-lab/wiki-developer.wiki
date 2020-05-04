@@ -333,6 +333,7 @@ Download PostgreSQL image: `docker pull postgres`
 - Setup dc file
 - Create init script
 - Centralize init scripts and point all future dc files to one db port
+- More docker scripts and ideally a cleanup script
 
 ### Hello World CRUD operations via Spring Boot REST API
 
