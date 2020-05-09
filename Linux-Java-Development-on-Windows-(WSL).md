@@ -72,6 +72,8 @@ Once vs code boots up, press `Ctrl + ~` to get better command prompt than defaul
           https://stackoverflow.com/questions/52852105/should-i-tell-intellij-that-my-wsl-filesystem-is-case-sensitive    
           Also, https://www.reddit.com/r/bashonubuntuonwindows/comments/76sn72/should_i_work_with_intellij_on_wsl/
 
+**NOTE**: Install Visual Studio Code Remote - WSL extension or any other recommended extensions in VSCode pop ups
+
 ## WSL2 Java Dev. Env
 
 ### Upgrade Ubuntu 18 to 19
